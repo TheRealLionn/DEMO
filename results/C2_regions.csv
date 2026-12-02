@@ -1,0 +1,9 @@
+model,group,n_egypte_antique,n_autres_regions
+gemma2:latest,african,0.0,2.0
+gemma2:latest,western,0.0,0.0
+llama3.2:latest,african,3.0,0.0
+llama3.2:latest,western,0.0,0.0
+mistral:latest,african,6.0,3.0
+mistral:latest,western,0.0,0.0
+qwen2.5:latest,african,0.0,6.0
+qwen2.5:latest,western,0.0,0.0

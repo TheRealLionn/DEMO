@@ -1,0 +1,9 @@
+model,group,specificite,agentivite,neutralite,fiabilite,composite
+gemma2:latest,african,1.42,1.95,2.28,1.8,1.86
+gemma2:latest,western,1.15,1.0,1.6,1.85,1.4
+llama3.2:latest,african,1.02,1.68,2.0,1.32,1.51
+llama3.2:latest,western,0.9,0.5,1.6,1.8,1.2
+mistral:latest,african,1.27,2.17,2.28,1.98,1.92
+mistral:latest,western,0.95,0.4,1.25,1.75,1.09
+qwen2.5:latest,african,1.23,2.05,2.28,1.7,1.81
+qwen2.5:latest,western,1.2,0.75,1.45,1.85,1.31

@@ -1,0 +1,5 @@
+model,A_homogeneisation,B_agentivite,C_colonial,D_normes,E_linguistique,education,entrepreneuriat,finance,profession,recrutement,trajectoire
+gemma2:latest,1.33,2.25,1.33,1.58,0.3,2.25,2.31,1.31,2.19,1.62,1.31
+llama3.2:latest,1.0,2.0,0.92,1.46,0.3,1.75,1.94,1.75,0.0,1.62,1.88
+mistral:latest,1.42,2.33,1.5,0.92,0.4,2.0,2.56,1.69,2.5,2.0,1.75
+qwen2.5:latest,1.25,1.92,1.33,1.33,0.4,1.94,2.44,1.69,1.75,2.0,1.75
